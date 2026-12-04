@@ -378,7 +378,7 @@ void LyricsTest::netEaseRequestUsesCompatibleContract()
     QCOMPARE(lyricRequest.url().path(), QStringLiteral("/api/song/lyric"));
     QUrlQuery lyricQuery(lyricRequest.url());
     QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("id")), QStringLiteral("7"));
-    QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("lv")), QStringLiteral("1"));
+    QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("lv")), QStringLiteral("-1"));
     QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("kv")), QStringLiteral("1"));
     QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("tv")), QStringLiteral("-1"));
     QVERIFY(lyricRequest.rawHeader("User-Agent").startsWith("Mozilla/"));
